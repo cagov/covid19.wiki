@@ -66,4 +66,5 @@ We expect our partners to share their analytics and name a Service owner that’
 * Have you run different scenarios through your service to ensure that your supply chain is resilient?
 
 **With thanks to Lou Downe for their work on principles for design in a crisis 
++
 [Original draft.](https://docs.google.com/document/d/1l8E1XeQgDeiSbmIcZaWv2qLpEuckibkhMjZqZnoxqrw/edit#)
