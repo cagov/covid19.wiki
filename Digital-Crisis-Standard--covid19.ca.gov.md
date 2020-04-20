@@ -1,12 +1,14 @@
 # Digital Crisis Standard- covid19.ca.gov
 
-**The Crisis Standard helps maintain the quality of the official California coronavirus response website, covid19.ca.gov.**
+The Crisis Standard helps maintain the quality of the official California coronavirus response website, covid19.ca.gov.
 
-**The California coronavirus response website’s goal is to provide accurate, up to date, actionable information to all people in California so that they can feel safe, informed, and be able to complete and adhere to any directives made by the State of California.**
+The California coronavirus response website’s goal is to provide accurate, up to date, actionable information to all people in California so that they can feel safe, informed, and be able to complete and adhere to any directives made by the State of California.
 
-**Californians don’t distinguish between the different tools and services we provide—they’re all State services—and so that quality needs to extend to everything we provide, whether we see it as part of covid19.ca.gov or not.**
+Californians don’t distinguish between the different tools and services we provide—they’re all State services—and so that quality needs to extend to everything we provide, whether we see it as part of covid19.ca.gov or not.
 
-_**To meet the Standard, we ask a series of questions to determine which content, tools and services we publish or link to.**_
+**To meet the Standard, we ask a series of questions to determine which content, tools and services we publish or link to.**
+
+------
 
 ## 1. Content is simple, clear and actionable 
 
