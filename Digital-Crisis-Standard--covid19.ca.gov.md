@@ -1,4 +1,4 @@
-# Crisis Standard 
+# Digital Crisis Standard- covid19.ca.gov
 
 **The Crisis Standard helps maintain the quality of the official California coronavirus response website, covid19.ca.gov.**
 
