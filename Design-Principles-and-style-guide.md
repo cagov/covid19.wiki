@@ -30,6 +30,13 @@ The main [COVID19](https://covid19.ca.gov) website uses the [Public Sans typefac
 ## Icons
 The state web template includes an [icon font](https://beta.template.webstandards.ca.gov/sample/icon-fonts.html) and has several COVID related icons available. Additionally an open source [COVID icon font](https://fontawesome.com/icons?d=gallery&q=covid-19&m=free) is also available and complements the state icon font. 
 
+## Branding 
+Branding elements are used lightly on the homepage. Homepage begins with a hero banner that has important information. Imagery in the hero banner is optional and should be blended with the primary color. 
+
+* **Logos:** [California for all](https://gmmb.app.box.com/s/kv1pzeg52sznf4vyml6j31pd4o30tlfc)
+* **Images:** [Hero banner/Backgrounds](https://govca.app.box.com/s/1vk3x2d20fjplsciqonrrohdrlr8vzs3)
+
+
 ## Web Toolkit
 A toolkit website that contains communications materials as well as graphical banners and imagery is also available at [COVID19 Response Toolkit](https://toolkit.covid19.ca.gov/partners/).
 
