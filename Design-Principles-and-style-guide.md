@@ -18,13 +18,16 @@ The main [COVID19](https://covid19.ca.gov) website uses the [Public Sans typefac
 * **Heading 3:** Public Sans Bold, color #000, font-size 1.75rem
 * **Heading 4:** Public Sans Bold, color #000, font-size 2rem
 
-### Colors
+### Paragraph text 
+* **Heading 1:** Public Sans, color #000, font-size 1.2rem
+
+## Colors
 * **Primary color:** #003d9d
 * **Secondary color:** #f2f5fc
 * **Accent color:** #ffcf44
 * **Accent color:** #ff8000
 
-### Icons
+## Icons
 The state web template includes an [icon font](https://beta.template.webstandards.ca.gov/sample/icon-fonts.html) and has several COVID related icons available. Additionally an open source [COVID icon font](https://fontawesome.com/icons?d=gallery&q=covid-19&m=free) is also available and complements the state icon font. 
 
 
