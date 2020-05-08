@@ -12,8 +12,8 @@ The foundational layer of the design components are based on [Bootstrap v4](http
 ## Typography
 The main [COVID19](https://covid19.ca.gov) website uses the Public Sans typeface(https://public-sans.digital.gov).
 
-###Headings 
-* Heading 1: Public Sans Bold, color #000, font-size 2.3rem
-* Heading 2: Public Sans Bold, color #000, font-size 2rem
+### Headings 
+* **Heading 1:** Public Sans Bold, color #000, font-size 2.3rem
+* **Heading 2:** Public Sans Bold, color #000, font-size 2rem
 
 
