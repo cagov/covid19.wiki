@@ -36,6 +36,12 @@ Branding elements are used lightly on the homepage. Homepage begins with a hero 
 * **Logos:** [California for all](https://gmmb.app.box.com/s/kv1pzeg52sznf4vyml6j31pd4o30tlfc)
 * **Images:** [Hero banner/Backgrounds](https://govca.app.box.com/s/1vk3x2d20fjplsciqonrrohdrlr8vzs3)
 
+## Page Layout
+Different content regions should be inside full width sections with varying background shades of the color palette. Most important and relevant content should be positioned top to bottom.
+
+## Social media shareability
+All pages on every website should have a clear headline and thumbnail image that previews on social channels when shared as a link. Thumbnail images should not be cropped and the entire image should fit into the social preview thumbnail. 
+
 
 ## Web Toolkit
 A toolkit website that contains communications materials as well as graphical banners and imagery is also available at [COVID19 Response Toolkit](https://toolkit.covid19.ca.gov/partners/).
