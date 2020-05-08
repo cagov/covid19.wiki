@@ -19,9 +19,10 @@ The main [COVID19](https://covid19.ca.gov) website uses the [Public Sans typefac
 * **Heading 4:** Public Sans Bold, color #000, font-size 2rem
 
 ### Colors
-* **Primary color:** #133e98
+* **Primary color:** #003d9d
 * **Secondary color:** #f2f5fc
 * **Accent color:** #ffcf44
+* **Accent color:** #ff8000
 
 
 
