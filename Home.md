@@ -1,4 +1,4 @@
-# Welcome to the California covid19 wiki!
+# Welcome to the California Digital covid19 Response wiki!
 
 This will help highlight guidance documents that show how we work and it extends from the Alpha design principles. Design principles help teams and stakeholders to align on design vision and decision-making. They give us a shared understanding to help us prioritize our next steps.
 
