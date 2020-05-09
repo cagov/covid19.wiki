@@ -1,6 +1,6 @@
 # Welcome to the covid19 wiki!
 
-This will help highlight guidance documents that show how we work and it extends from the Alpha design principles. Design principles help teams and stakeholders to align on design vision and decision-making.They give us a shared understanding to help us prioritize our next steps.
+This will help highlight guidance documents that show how we work and it extends from the Alpha design principles. Design principles help teams and stakeholders to align on design vision and decision-making. They give us a shared understanding to help us prioritize our next steps.
 
 For our design principles, we are leveraged the proven work and best practices of teams like 18F, USDS, and the UK Government Digital Services. 
 
@@ -27,8 +27,7 @@ These principles will inform our product design. And we’ll continue to iterate
 In this wiki you will find:
 * [Crisis standard](https://github.com/cagov/covid19/wiki/Crisis-standard)
 * [Inclusivity considerations](https://github.com/cagov/covid19/wiki/Inclusivity-considerations-checklist)
-* Content process- In progress
-* Content Principles and style guide - in progress
+* [Design Principles and style guide](https://github.com/cagov/covid19/wiki/Design-Principles-and-style-guide) 
 
 ### Resources
 * GOV.UK Government Design Principles
