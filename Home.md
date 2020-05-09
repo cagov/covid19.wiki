@@ -26,8 +26,8 @@ These principles will inform our product design. And we’ll continue to iterate
 ### Summary
 In this wiki you will find:
 * [Crisis standard](https://github.com/cagov/covid19/wiki/Crisis-standard)
-* [Inclusivity considerations](https://github.com/cagov/covid19/wiki/Inclusivity-considerations-checklist)
 * [Design Principles and style guide](https://github.com/cagov/covid19/wiki/Design-Principles-and-style-guide) 
+* [Inclusivity considerations](https://github.com/cagov/covid19/wiki/Inclusivity-considerations-checklist)
 
 ### Resources
 * GOV.UK Government Design Principles
