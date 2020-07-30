@@ -2,10 +2,10 @@
 
 These events are attached to any of our accordion elements which can be on any page
 
-| Category  | Action | Label |
-| ------------- | ------------- | ------------- |
-| "click"  | "accordion"  | accordion header string  | current
-| "accordion"  | "click"  | accordion header string  | for historical data reporting
+| Category  | Action | Label | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| "click"  | "accordion"  | accordion header string  | for current reporting |
+| "accordion"  | "click"  | accordion header string  | for historical reporting |
 
 
 ## Is this page useful
