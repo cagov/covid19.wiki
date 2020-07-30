@@ -4,7 +4,8 @@ These events are attached to any of our accordion elements which can be on any p
 
 | Category  | Action | Label |
 | ------------- | ------------- | ------------- |
-| "click"  | "accordion"  | accordion header string  |
+| "click"  | "accordion"  | accordion header string  | current
+| "accordion"  | "click"  | accordion header string  | for historical data reporting
 
 
 ## Is this page useful
