@@ -13,4 +13,4 @@ We have a widget in the footer that asks users: Is this page useful? We send eve
 
 | Category  | Action | Label |
 | ------------- | ------------- | ------------- |
-| "rating"  | "helpful"  | "yes"  |
+| "rating"  | "helpful"  | "yes" or "no"  |
