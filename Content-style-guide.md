@@ -204,3 +204,50 @@ Use numbered lists when a user needs to do tasks in a certain order, like a proc
 * Link to content that already exists on an agency website. Do not duplicate it. Prepare users with the information they need before they select the link.
 
 An example of a numbered list is [Hire a licensed contractor for home improvements](https://www.alpha.ca.gov/hire-licensed-contractor-home-improvements/).
+
+### Questions and answers
+People often think in terms of a question they have. Creating anticipated questions and providing answers to them is an effective way to meet their needs.
+
+When creating a question and answer section, just call it _Questions and answers_. Don’t add any information like _Questions and answers about financial help_. If questions and answers cluster around certain topics, create subheaders to organize them.
+
+### Guide
+A guide is a comprehensive summary of complex information. It usually spans multiple pages. Side navigation lets users move between pages.
+
+An example of a guide is [Apply for unemployment insurance](https://www.alpha.ca.gov/apply-for-unemployment-insurance/).
+
+### Smart answer
+A smart answer gives the user an answer that’s specific to their location or situation. Users enter info into one or two form fields.
+
+* Be clear about any limits of the answer.
+  * Example: If we can only look up cities in California, share that up front instead of through an error message. 
+* Give the button a descriptive term that anticipates the info the user will receive
+  * Example: **Check your water** instead of **Enter**.
+* Make error messages proactive instead of assigning blame.
+  * Example: _Please enter a city in California_ instead of _You entered a city outside of California_. 
+
+Examples of smart answers are [Find the minimum wage in your city](https://www.alpha.ca.gov/find-minimum-wage-your-city/) and [Check lane closures for your trip](https://www.alpha.ca.gov/check-lane-closures/).
+
+### Guided answer
+A guided answer takes users through multiple questions to provide an answer tailored to them. 
+* When the questions are on separate pages, a **Next** button is helpful. The final button should convey the outcome, like **Check if you qualify**.
+* Give users a way to get back to the previous question. Separate it from the buttons used to answer questions. 
+
+An example of a guided answer is [Check if you can get a discounted phone service](https://www.alpha.ca.gov/check-if-you-can-get-discounted-phone-service/).
+
+### Checklists
+Use a checklist when you want a user to be able to select multiple options from a list. Use radio buttons if you only want them to select one option.
+
+### Forms
+Forms allow users to enter in their information and get an answer specific to them and their needs.
+
+* Create titles for each field. Do not use placeholder text that disappears when the user starts typing. It’s hard to remember what belongs in the field or ensure it’s accurate. Placeholder text also is not accessible.
+* Display valid options as a user starts typing to confirm what they can choose.
+* Add helper text that appears outside the field if someone makes an invalid entry.
+  * Example: _Please enter a nine-digit phone number such as 555-555-5555._
+* Include a button to explain what type of results users will get.
+  * Example: **Search for your city**.
+
+### Alerts
+Alerts highlight important or time-sensitive information like deadlines. Use numerals inside alerts instead of spelling out numbers.
+### Info boxes
+Put important information in an info box to help readers find it quickly while skimming. If the content is urgent, use an alert instead.
