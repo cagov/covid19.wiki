@@ -98,3 +98,109 @@ Write how you speak. Read your writing out loud to hear how it sounds.
 * Refer to people as _you_, and the government or agency as _we_. Don’t use _me_ or _my_. It’s unclear if _me_ refers to the readers or the writer.
 
 We use AP Style with a few differences. We use the serial comma (also called the Oxford comma) to reduce confusion. It’s the comma that comes before _and_ in: _We brought apples, bananas, and oranges_.
+
+### Accessibility
+We write for all Californians.
+
+Keep the following people in mind when you write:
+* Californians with limited financial resources
+* Californians without internet access
+* Californians who live in difficult housing situations (like those with domestic violence)
+* Californians struggling with depression or suicide
+* Californians without a fixed address
+* Californians with disabilities
+* Communities of color
+* Immigrant Californians
+* Tribal communities
+* Californians with limited or no English fluency
+* Rural Californians
+
+When discussing benefits and supports, state:
+* Minimum requirements
+* Any income restrictions
+* If it’s available regardless of immigration status, including:
+  * How their personal information is protected
+  * Which immigrants are eligible
+  * If it counts under the public charge rule
+
+If writing for a specific audience, consider what languages the content should be translated into.
+
+### Get to know the people who use your site
+Google Analytics and Search Console shows you the words people are using online. They provide keywords people use to find a page and what they’re trying to find on the page. Modify the content or metadata to mirror their language.
+
+Work with user researchers to do deeper testing to understand how well people can complete tasks and discover needs you may not know about.
+
+## Structure and Formatting
+Well-structured content is easy to read and accessible.
+
+### Headings
+Clear readings make pages easier to scan and understand.
+
+* Use sentence case. Capitalize the first word and proper nouns. It’s friendlier and helps readers recognize proper nouns.
+* Make the name of your page an h1 header. Only use one h1 header per page.
+* Use header levels in ascending numerical order. Do not skip steps. It’s OK to repeat header levels.
+* Always have at least one line of text between headers.
+
+Check your heading structure in Google Docs. Select **View** and **Show Document Outline** to confirm they nest appropriately.
+
+### Lead class text
+Lead class text makes text larger. Use it to explain the service or topic at the top of the page, underneath the h1. Only use one paragraph of lead class text per page.
+
+### Titles
+The title appears when you hover over the page tab in a browser. It helps users change between tabs on their browser.
+
+Make the title the page heading followed by a hyphen and the site name. This gives users a full understanding of the page. Here’s an example, including the coding tags: _<title>Content guide - Alpha.CA.gov</title>_
+
+### Page URLs
+Use the h1 of the page to create your URL. This helps search engines find the page.
+
+Replace spaces in the title with hyphens so search engines can read them. Delete the conjunctions, prepositions, and articles as long as the URL still keeps the same meaning.
+* A page titled _Hire a licensed contractor for home improvements_ would become _/hire-licensed-contractor-home-improvements_.
+* Don’t make _Growing up with diabetes_ into _/growing-diabetes_. This has a different meaning.
+
+Use the site map to build the URL. If the licensed contractor page lives under a page called Services, the URL would be: _alpha.ca.gov/services/hire-licensed-contractor-home-improvements_
+
+Any time the site name is spelled out in content, make it a hyperlink to the homepage.
+
+### Bold, italics, underlining
+Make important information or keywords users search for bold. We do not use italics for emphasis.
+
+Do not underline content. Web browsers highlight links automatically. Underlining non-link content confuses readers.
+
+### Links and buttons
+Use a button with a form or to highlight something the user wants to do. Links are embedded in text instead of standing alone.
+
+* Link to webpages instead of PDFs as much as possible. Webpages are more accessible across devices, more easily searched, and less likely to break.
+* Make the link title match the title of the destination page as much as possible. This helps people know they arrived in the right place.
+* When creating a button, be short, descriptive, and distinctive.
+* Start with an active verb like **Apply**, **Submit**, or **Search**. This keeps the focus on the user’s needs.
+* Do not use _See more_, _Here_, or _View more_. They do not give the user a good idea where they’ll go. These phrases also assume everyone can see.
+
+## Content types
+Some content comes across better in non-paragraph form. Bullet points, alerts, and info boxes also make pages easier to scan. 
+
+### Bullet points
+Use bullet points for a list of items that are related.
+
+* Put a period at the end of a bullet point if it’s a full sentence.
+  * _Ask family and friends for contractors they recommend._
+  * _Search online and read reviews, but consider the source._
+  * _For repairs, your homeowners insurance might cover the cost and suggest contractors for you._
+
+Do not add a period if the bullet point is not a full sentence. Capitalize the first word of every bullet point.
+_Ask the contractor to share the name of their insurance carrier and copies of both their:_
+* _Workers’ compensation insurance_
+* _General liability insurance_
+
+Be consistent with whether your bullet points are sentences or not.
+
+### Numbered lists
+Use numbered lists when a user needs to do tasks in a certain order, like a process. They’re especially helpful if the steps happen across different agencies. 
+* Start each task with a verb.
+* Provide a high-level summary in the task. Put smaller details in the Show/Hide text.
+* Keep the description short, no more than a few paragraphs.
+  * If it cannot be condensed, make a guide instead.
+* Give each number an [ARIA label](https://www.a11y-101.com/development/aria-label) so screen readers can read them aloud as step one, step two, and so on.
+* Link to content that already exists on an agency website. Do not duplicate it. Prepare users with the information they need before they select the link.
+
+An example of a numbered list is [Hire a licensed contractor for home improvements](https://www.alpha.ca.gov/hire-licensed-contractor-home-improvements/).
