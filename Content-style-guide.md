@@ -71,6 +71,7 @@ Plain language is clear and accessible to everyone, including readers with cogni
   * Example: write _help_ instead of _helping_.
 * Write in present tense.
 * Do not use pronouns like _this_, _those_, and _these_ or references like _as above_. They’re vague. Restate what you’re referring to.
+* Write out or abbreviate months in dates. Some cultures interpret 9/5/2020 as May 9, 2020, instead of September 5, 2020.
 
 ### Reading level
 Write at a sixth grade level or lower. Some content may not be able to reach this goal, but always look for opportunities to improve through simpler words and shorter sentences. Check reading levels with the [Hemingway Editor](http://hemingwayapp.com/). Eliminate very hard to read sentences and minimize hard to read sentences.
@@ -130,7 +131,7 @@ Google Analytics and Search Console shows you the words people are using online.
 
 Work with user researchers to do deeper testing to understand how well people can complete tasks and discover needs you may not know about.
 
-## Structure and Formatting
+## Structure and formatting
 Well-structured content is easy to read and accessible.
 
 ### Headings
