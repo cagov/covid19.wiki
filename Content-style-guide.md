@@ -134,7 +134,7 @@ Work with user researchers to do deeper testing to understand how well people ca
 Well-structured content is easy to read and accessible.
 
 ### Headings
-Clear readings make pages easier to scan and understand.
+Clear headings make pages easier to scan and understand.
 
 * Use sentence case. Capitalize the first word and proper nouns. It’s friendlier and helps readers recognize proper nouns.
 * Make the name of your page an h1 header. Only use one h1 header per page.
@@ -220,7 +220,7 @@ A smart answer gives the user an answer that’s specific to their location or s
 
 * Be clear about any limits of the answer.
   * Example: If we can only look up cities in California, share that up front instead of through an error message. 
-* Give the button a descriptive term that anticipates the info the user will receive
+* Give the button a descriptive term that anticipates the info the user will receive.
   * Example: **Check your water** instead of **Enter**.
 * Make error messages proactive instead of assigning blame.
   * Example: _Please enter a city in California_ instead of _You entered a city outside of California_. 
