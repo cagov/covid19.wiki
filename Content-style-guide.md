@@ -176,6 +176,9 @@ Use a button with a form or to highlight something the user wants to do. Links a
 * Start with an active verb like **Apply**, **Submit**, or **Search**. This keeps the focus on the user’s needs.
 * Do not use _See more_, _Here_, or _View more_. They do not give the user a good idea where they’ll go. These phrases also assume everyone can see.
 
+### Notes and disclaimers
+When info (especially data in tables or graphs) needs an explanation, follow it with a note to provide clarity. Make the note smaller to signal to the reader that it is secondary info. In WordPress, use this code in the HTML view to create smaller text: `<p class="small-text"> … </p>`
+
 ## Content types
 Some content comes across better in non-paragraph form. Bullet points, alerts, and info boxes also make pages easier to scan. 
 
