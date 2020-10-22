@@ -84,6 +84,7 @@ Use short sentences and paragraphs. They’re easier to read and accessible for 
 * Remove words that don’t add value.
   * Example: don’t say _please_ when telling a reader what to do.
 * Be direct and confident.
+* When using numbers, only go to one decimal place. If you do not need decimal points, use whole numbers.
 
 ### Organize content by importance
 Put the most important content first on a page. This is often the content that applies to the most people. Content that applies to the least people (like specific populations) last.
