@@ -72,6 +72,8 @@ Plain language is clear and accessible to everyone, including readers with cogni
 * Write in present tense.
 * Do not use pronouns like _this_, _those_, and _these_ or references like _as above_. They’re vague. Restate what you’re referring to.
 * Write out or abbreviate months in dates. Some cultures interpret 9/5/2020 as May 9, 2020, instead of September 5, 2020.
+* Use numerals instead of spelling out numbers.
+  * Pnly go to one decimal place. Only use decimals when you need to.
 
 ### Reading level
 Write at a sixth grade level or lower. Some content may not be able to reach this goal, but always look for opportunities to improve through simpler words and shorter sentences. Check reading levels with the [Hemingway Editor](http://hemingwayapp.com/). Eliminate very hard to read sentences and minimize hard to read sentences.
@@ -84,7 +86,6 @@ Use short sentences and paragraphs. They’re easier to read and accessible for 
 * Remove words that don’t add value.
   * Example: don’t say _please_ when telling a reader what to do.
 * Be direct and confident.
-* When using numbers, only go to one decimal place. If you do not need decimal points, use whole numbers.
 
 ### Organize content by importance
 Put the most important content first on a page. This is often the content that applies to the most people. Content that applies to the least people (like specific populations) last.
@@ -253,6 +254,6 @@ Forms allow users to enter in their information and get an answer specific to th
   * Example: **Search for your city**.
 
 ### Alerts
-Alerts highlight important or time-sensitive information like deadlines. Use numerals inside alerts instead of spelling out numbers.
+Alerts highlight important or time-sensitive information like deadlines.
 ### Info boxes
 Put important information in an info box to help readers find it quickly while skimming. If the content is urgent, use an alert instead.
