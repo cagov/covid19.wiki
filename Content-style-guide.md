@@ -220,12 +220,12 @@ People often think in terms of a question they have. Creating anticipated questi
 
 When creating a question and answer section, just call it _Questions and answers_. Don’t add any information like _Questions and answers about financial help_. If questions and answers cluster around certain topics, create subheaders to organize them.
 
-### Guide
+### Guides
 A guide is a comprehensive summary of complex information. It usually spans multiple pages. Side navigation lets users move between pages.
 
 An example of a guide is [Apply for unemployment insurance](https://www.alpha.ca.gov/apply-for-unemployment-insurance/).
 
-### Smart answer
+### Smart answers
 A smart answer gives the user an answer that’s specific to their location or situation. Users enter info into one or two form fields.
 
 * Be clear about any limits of the answer.
@@ -237,7 +237,7 @@ A smart answer gives the user an answer that’s specific to their location or s
 
 Examples of smart answers are [Find the minimum wage in your city](https://www.alpha.ca.gov/find-minimum-wage-your-city/) and [Check lane closures for your trip](https://www.alpha.ca.gov/check-lane-closures/).
 
-### Guided answer
+### Guided answers
 A guided answer takes users through multiple questions to provide an answer tailored to them. 
 * When the questions are on separate pages, a **Next** button is helpful. The final button should convey the outcome, like **Check if you qualify**.
 * Give users a way to get back to the previous question. Separate it from the buttons used to answer questions. 
