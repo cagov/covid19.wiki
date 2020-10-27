@@ -178,6 +178,8 @@ Use a button with a form or to highlight something the user wants to do. Links a
 * When creating a button, be short, descriptive, and distinctive.
 * Start with an active verb like **Apply**, **Submit**, or **Search**. This keeps the focus on the user’s needs.
 * Do not use _See more_, _Here_, or _View more_. They do not give the user a good idea where they’ll go. These phrases also assume everyone can see.
+* Limit number of links so as to make the text more readable. If you have several relevant links, put them in a bulleted list after your main text.
+* Have links support comprehension, not disrupt it. Do not link until it's alright to send the user away (after you've conveyed your point).
 
 ### Notes and disclaimers
 When info (especially data in tables or graphs) needs an explanation, follow it with a note to provide clarity. Make the note smaller to signal to the reader that it is secondary info. In WordPress, use this code in the HTML view to create smaller text: `<p class="small-text"> … </p>`
