@@ -60,7 +60,9 @@ Plain language is clear and accessible to everyone, including readers with cogni
   * Do not sacrifice clarity for simplicity.
   * For medical content, the CDC maintains [a list of everyday words](https://www.cdc.gov/healthcommunication/everydaywords/index.html).
 * Explain jargon when you have to use it.
-* Spell out acronyms when first used. Put the acronym in parentheses if you use it later.
+* Spell out acronyms when first used. Put the acronym in parentheses after the first use if you use it later.
+  * Spell out the acronym the first time it is used in an accordion even if it's been used earlier in the page. We do this because accordions can show up as a quick answer where they will not have the benefit of the page context.
+  * Do not spell out CDC. The acronym is better known than "Centers for Disease Control and Prevention."
 * Use positive phrases instead of negative ones. They’re easier to understand.
   * Example: write _lack_ instead of _do not have_.
 
