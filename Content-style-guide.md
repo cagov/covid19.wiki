@@ -76,6 +76,7 @@ Plain language is clear and accessible to everyone, including readers with cogni
 * Write out or abbreviate months in dates. Some cultures interpret 9/5/2020 as May 9, 2020, instead of September 5, 2020.
 * Use numerals instead of spelling out numbers.
   * Only go to one decimal place. Only use decimals when you need to.
+  * Use commas in numbers over 999. This helps people understand order of magnitude.
 
 ### Reading level
 Write at a sixth grade level or lower. Some content may not be able to reach this goal, but always look for opportunities to improve through simpler words and shorter sentences. Check reading levels with the [Hemingway Editor](http://hemingwayapp.com/). Eliminate very hard to read sentences and minimize hard to read sentences.
