@@ -66,6 +66,9 @@ Plain language is clear and accessible to everyone, including readers with cogni
 * Use positive phrases instead of negative ones. They’re easier to understand.
   * Example: write _lack_ instead of _do not have_.
 
+### Usage list
+* We use _Latino_ instead of other terms like _Latinx_ or _Hispanic_. This conforms with standard demographic terms we use in our data visualizations.
+
 ### Clear sentences
 * Use [active voice](https://plainlanguage.gov/guidelines/conversational/use-active-voice/) and strong verbs.
   * Do not use [hidden verbs](https://plainlanguage.gov/guidelines/words/avoid-hidden-verbs/).
