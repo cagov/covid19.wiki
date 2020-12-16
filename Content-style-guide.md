@@ -197,12 +197,12 @@ When info (especially data in tables or graphs) needs an explanation, follow it 
 Some content comes across better in non-paragraph form. Bullet points, alerts, and info boxes also make pages easier to scan. 
 
 ### Bullet points
-Use bullet points for a list of items that are related.
+Use bullet points for a list of items that are related. Only use bullet points if there is more than one item in the list.
 
-* Put a period at the end of a bullet point if it’s a full sentence.
-  * _Ask family and friends for contractors they recommend._
-  * _Search online and read reviews, but consider the source._
-  * _For repairs, your homeowners insurance might cover the cost and suggest contractors for you._
+Put a period at the end of a bullet point if it’s a full sentence.
+* _Ask family and friends for contractors they recommend._
+* _Search online and read reviews, but consider the source._
+* _For repairs, your homeowners insurance might cover the cost and suggest contractors for you._
 
 Do not add a period if the bullet point is not a full sentence. Capitalize the first word of every bullet point.
 _Ask the contractor to share the name of their insurance carrier and copies of both their:_
