@@ -10,23 +10,23 @@ NOTE: Our design is in the process of being iterated on through various efforts 
 The foundational layer of the design components are based on [Bootstrap v4](https://getbootstrap.com) as well as the latest version of the [CA state web template](https://beta.template.webstandards.ca.gov). Additionally several dynamic content components are built as portable [npm modules](https://www.npmjs.com/search?q=cagov). 
 
 ## Typography
-The main [COVID19](https://covid19.ca.gov) website uses the [Public Sans typeface](https://public-sans.digital.gov). Mainly headings 1 through 4 are used throughout webpages. 
+The main [COVID19](https://covid19.ca.gov) website uses Roboto and Montserrat typefaces. Mainly headings 1 through 4 are used throughout webpages. 
 
 ### Headings 
-* **Heading 1:** Public Sans Bold, color #000, font-size 2.3rem
-* **Heading 2:** Public Sans Bold, color #000, font-size 2rem
-* **Heading 3:** Public Sans Bold, color #000, font-size 1.75rem
-* **Heading 4:** Public Sans Bold, color #000, font-size 2rem
+* **Heading 1:** Montserrat bold 700, font-size 2.3rem
+* **Heading 2:** Montserrat bold 700, font-size 2rem
+* **Heading 3:** Roboto bold 700, font-size 1.5rem
+* **Heading 4:** Roboto bold 700, font-size 1.4rem
 
 ### Paragraph text 
-* **paragraph:** Public Sans, color #000, font-size 1.2rem
+* **paragraph:** Roboto regular 300, color #00000, font-size 1.2rem,  line height 1.5, paragraph spacing 1.2rem
 
 ## Colors
 * **Primary color:** #1f2574
 * **Secondary color:** #003d9d
 * **Accent color:** #f2f5fc
-* **Accent color:** #ffcf44
 * **Accent color:** #ff8000
+* **Accent color:** #92C5DE
 
 ## Icons
 The state web template includes an [icon font](https://beta.template.webstandards.ca.gov/sample/icon-fonts.html) and has several COVID related icons available. Additionally an open source [COVID icon font](https://fontawesome.com/icons?d=gallery&q=covid-19&m=free) is also available and complements the state icon font. 
