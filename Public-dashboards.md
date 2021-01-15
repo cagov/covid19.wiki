@@ -23,7 +23,7 @@ ObservablesHQ is a great tool for experimenting with charts. Here are some basic
 
 <a href="https://observablehq.com/@aaronhans/test-background-fill"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/bar-chart.jpg" /></a>
 
-#### Bar chart with filled in background:
+#### Colored county map with rollovers:
 
 <a href="https://observablehq.com/@aaronhans/ca-county-tiers"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/map-viz.jpg" /></a>
 
