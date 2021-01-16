@@ -23,7 +23,18 @@ ObservablesHQ is a great tool for experimenting with charts. Here are some basic
 
 <a href="https://observablehq.com/@aaronhans/test-background-fill"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/bar-chart.jpg" /></a>
 
+#### Using scales
+
+<a href="https://observablehq.com/@d3/learn-d3-scales?collection=@d3/learn-d3"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/d3-scales.jpg" /></a>
+
+#### Shapes
+
+<a href="https://observablehq.com/@d3/learn-d3-shapes?collection=@d3/learn-d3"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/d3-shapes.jpg" /></a>
+
 #### Colored county map with rollovers:
 
 <a href="https://observablehq.com/@aaronhans/ca-county-tiers"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/map-viz.jpg" /></a>
 
+#### Animating
+
+<a href="https://observablehq.com/@d3/learn-d3-animation?collection=@d3/learn-d3"><img src="https://cagov.github.io/covid19.ca.gov-site-handbook/static/img/d3-anim.jpg" /></a>
