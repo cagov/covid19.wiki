@@ -1,3 +1,7 @@
+## Event hooks conventions
+
+If a specific query selector is needed to attach an event create a new classname with a ```js-``` prefix. Using that only for javascript event attachment makes it obvious to a developer only concerned with layout that they are affecting javascript when they are modifying HTML.
+
 ## Accordion clicks
 
 These events are attached to any of our accordion elements which can be on any page
