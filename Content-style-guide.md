@@ -1,1 +1,1 @@
-The covid19.ca.gov style guide now lives in our [internal documentation site](https://cagov.github.io/covid19.ca.gov-site-eng-playbook/components/when/content-style-guide.html).
+The covid19.ca.gov style guide now lives with the [California Design System](https://designsystem.webstandards.ca.gov/style/content/).
